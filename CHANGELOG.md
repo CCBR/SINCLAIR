@@ -1,5 +1,8 @@
 ## SINCLAIR development version
 
+- Fix compatibility with Nextflow v26.10 strict syntax by moving the `onComplete` handler into the entry workflow. (#267, @kelly-sovacool)
+- Fix permission errors when running workflows installed with `pip`. (#267, @kelly-sovacool)
+
 ## SINCLAIR 0.4.1
 
 - Pin `ccbr_tools` to v0.7. (#263, @kelly-sovacool)

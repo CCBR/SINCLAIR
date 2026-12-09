@@ -32,10 +32,16 @@ workflow INPUT_CHECK_GEX {
 workflow INPUT_CHECK_ATAC {
     take:
         samplesheet
+        contrast_samplesheet
+        run_cellranger
 
     main:
-        SAMPLESHEET_CHECK (samplesheet)
-            .atac_samplesheet
+        SAMPLESHEET_CHECK (
+            samplesheet,
+            contrast_samplesheet,
+            run_cellranger
+        )
+        SAMPLESHEET_CHECK.out.atac_samplesheet
             .splitCsv()
             .map { row ->
                     def id = row[0]

@@ -6,11 +6,11 @@ process BATCH_CORRECT_INTEGRATION {
 
     input:
     tuple val(gid), path(rds_m)
-    tuple val(gid), path(rds_h)
-    tuple val(gid), path(rds_r)
-    tuple val(gid), path(rds_c)
-//    tuple val(gid), path(rds_s)
-    tuple val(gid), path(rds_l)
+    tuple val(gid_h), path(rds_h)
+    tuple val(gid_r), path(rds_r)
+    tuple val(gid_c), path(rds_c)
+//    tuple val(gid_s), path(rds_s)
+    tuple val(gid_l), path(rds_l)
     val(species)
     val(npcs)
     val(resolution_list)
