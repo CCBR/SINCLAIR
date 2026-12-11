@@ -43,5 +43,5 @@ identifiers:
     type: doi
     value: 10.5281/zenodo.15283503
 doi: 10.5281/zenodo.15283503
-version: v0.4.1
-date-released: "2026-11-12"
+version: v0.4.2
+date-released: "2026-12-11"
