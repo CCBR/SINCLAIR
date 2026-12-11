@@ -1,3 +1,5 @@
+## SINCLAIR development version
+
 ## SINCLAIR 0.4.2
 
 - Fix compatibility with Nextflow v26.10 strict syntax by moving the `onComplete` handler into the entry workflow. (#267, @kelly-sovacool)
