@@ -59,10 +59,10 @@
     }
   ],
   "codeRepository": "https://github.com/CCBR/SINCLAIR",
-  "datePublished": "2026-11-12",
+  "datePublished": "2026-12-11",
   "identifier": "https://doi.org/10.5281/zenodo.15283503",
   "license": "https://spdx.org/licenses/MIT",
   "name": "SINCLAIR: SINgle CelL AnalysIs Resource",
   "url": "https://ccbr.github.io/SINCLAIR",
-  "version": "v0.4.1"
+  "version": "v0.4.2"
 }
